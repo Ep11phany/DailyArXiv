@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - November 27, 2026
+title: Latest 15 Papers - November 30, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -7,25 +7,30 @@ labels: documentation
 ## Large Language Model
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[Diverse Alternative Reasoning Traces for Hard Math Problems](https://arxiv.org/abs/2611.34928v1)** | 2026-11-25 | <details><summary>NeurI...</summary><p>NeurIPS 2026 (Workshops)</p></details> |
-| **[One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics](https://arxiv.org/abs/2611.34925v1)** | 2026-11-25 | <details><summary>17 pa...</summary><p>17 pages, 9 figures, 21 tables, including appendices</p></details> |
-| **[ProbFaS: Probabilistic Video Frame Selection for MLLMs via Multi-Fidelity Calibration](https://arxiv.org/abs/2611.34903v1)** | 2026-11-25 |  |
-| **[AltRA-Test: An Alternative Annotator Test for LLM Judges Without Shared Annotators](https://arxiv.org/abs/2611.26073v2)** | 2026-11-25 |  |
-| **[Stranger Things: When Objects Appear Without Their Typical Neighbors](https://arxiv.org/abs/2611.34881v1)** | 2026-11-25 | <details><summary>This ...</summary><p>This paper was accepted to the 40th Conference on Neural Information Processing Systems (NeurIPS 2026). Track on Evaluations and Datasets. Dataset: huggingface.co/datasets/sidgairo18/strange-bench</p></details> |
-| **[A Survey of Security, Privacy, and Ethics of Large Language Models in Telecom](https://arxiv.org/abs/2611.34868v1)** | 2026-11-25 | <details><summary>5 pag...</summary><p>5 pages, 1 figure, published in COMSNETS 2025 conference</p></details> |
-| **[Proof or Bluff? Evaluating LLMs on 2025 USA Math Olympiad](https://arxiv.org/abs/2503.21934v6)** | 2026-11-25 |  |
-| **[Put the World Back: Timestamps Matter in Time Series Reasoning](https://arxiv.org/abs/2611.34848v1)** | 2026-11-25 | <details><summary>Accep...</summary><p>Accepted at the NeurIPS 2026 Workshop on Foundation Models for Temporal Systems. 34 pages. Equal contribution: Tingrui Huang and Yuanyuan Deng</p></details> |
-| **[Knowledge-Base Gradient Descent: Self-Structuring Learning through Question Answering](https://arxiv.org/abs/2611.34841v1)** | 2026-11-25 |  |
-| **[Proverbs As A Window On Collective Prescriptions](https://arxiv.org/abs/2611.34832v1)** | 2026-11-25 |  |
-| **[Repairing the Trustworthiness of Distilled Language Models](https://arxiv.org/abs/2611.34831v1)** | 2026-11-25 |  |
-| **[VulnSafe: Measuring Vulnerability-Aware Relational Safety in Large Language Models](https://arxiv.org/abs/2611.34819v1)** | 2026-11-25 |  |
-| **[MathArena: Evaluating LLMs on Uncontaminated Math Competitions](https://arxiv.org/abs/2505.23281v4)** | 2026-11-25 |  |
-| **[PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank](https://arxiv.org/abs/2611.34785v1)** | 2026-11-25 |  |
-| **[Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense](https://arxiv.org/abs/2611.34770v1)** | 2026-11-25 | <details><summary>20 pa...</summary><p>20 pages, 4 figures, 4 tables. Authors' version, before peer review, of a paper accepted at the 5th Workshop on Active Defense and Deception (AD&D 2026), co-located with ESORICS 2026, Rome, Italy, 18 September 2026. To appear in the workshop proceedings; please cite the proceedings version when its DOI is available</p></details> |
+| **[PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090](https://arxiv.org/abs/2611.37942v1)** | 2026-11-27 | <details><summary>20 pa...</summary><p>20 pages. Project page: https://dualverse-ai.github.io/pocketrl/. Part of the Autonomous Research Program: https://dualverse.ai/auto_research</p></details> |
+| **[Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks](https://arxiv.org/abs/2611.37917v1)** | 2026-11-27 | ICML 2026 |
+| **[Safety and accuracy diverge across deployment conditions in clinical large language models](https://arxiv.org/abs/2605.04039v3)** | 2026-11-27 | <details><summary>Publi...</summary><p>Published in npj Digital Medicine</p></details> |
+| **[A Proactive Longitudinal Clinical Agent for ICU Monitoring](https://arxiv.org/abs/2611.37906v1)** | 2026-11-27 |  |
+| **[Are Language Models Sensitive to Morally Irrelevant Distractors?](https://arxiv.org/abs/2602.09416v3)** | 2026-11-27 | <details><summary>Accep...</summary><p>Accepted to EACL Findings 2027</p></details> |
+| **[The Role of Recurrent Memory in Event-Based Vision](https://arxiv.org/abs/2611.37880v1)** | 2026-11-27 |  |
+| **[EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents](https://arxiv.org/abs/2611.37877v1)** | 2026-11-27 | <details><summary>19 pa...</summary><p>19 pages, 5 figures, including appendices. Project repository: https://github.com/xy-liang22/EchoMERIT</p></details> |
+| **[Monitoring Activations for Real-Time Detection of Cyber Misuse](https://arxiv.org/abs/2611.37857v1)** | 2026-11-27 | <details><summary>25 pa...</summary><p>25 pages, 15 figures, 14 tables</p></details> |
+| **[Generalization, Explainability and Limitation of Weight-Space Programming](https://arxiv.org/abs/2611.37841v1)** | 2026-11-27 | <details><summary>40 pa...</summary><p>40 pages, 4 figures, 5 tables</p></details> |
+| **[A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented Generation](https://arxiv.org/abs/2611.37839v1)** | 2026-11-27 | <details><summary>20 pa...</summary><p>20 pages, 4 figures, 24 tables</p></details> |
+| **[GeoGroup: Scalable Geometry-Preserving Dictionary Sharing for LLM Compression](https://arxiv.org/abs/2611.37838v1)** | 2026-11-27 |  |
+| **[Explanation-Guided Distillation for Human-Aligned LLM-Judges](https://arxiv.org/abs/2611.37828v1)** | 2026-11-27 |  |
+| **[ISA-Bench: A Benchmark for Computational Reasoning Across Instruction Set Architectures](https://arxiv.org/abs/2609.22878v2)** | 2026-11-27 | <details><summary>Accep...</summary><p>Accepted to EACL 2027 (Main Conference). 23 pages, 5 figures, 8 tables</p></details> |
+| **[HistXLS: Cross-Lingual Text Summarization of Historical Documents](https://arxiv.org/abs/2611.37746v1)** | 2026-11-27 | <details><summary>Accep...</summary><p>Accepted at EACL 2027 (Findings)</p></details> |
+| **[Scaling Engram Inference with Tiered CXL Memory and Cross-Block Execution](https://arxiv.org/abs/2611.37738v1)** | 2026-11-27 | <details><summary>13 pa...</summary><p>13 pages, 12 figures, 6 tables</p></details> |
 
 ## RAG
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[ShieldRAG: A Robust RAG Defense Framework Against Complex Corpus-Poisoning Attacks](https://arxiv.org/abs/2611.36773v1)** | 2026-11-27 | <details><summary>16 pa...</summary><p>16 pages, 11 figures, 11 tables (including appendices)</p></details> |
+| **[Scrutinizing the Scrutinizer: Reward-Aligned RAG Generators Learn to Game Reference-Free Judges](https://arxiv.org/abs/2611.36485v1)** | 2026-11-26 |  |
+| **[KVFocus: A Perturbation-Theoretic Token-Risk Score for Selective KV Cache Reuse in RAG](https://arxiv.org/abs/2611.36349v1)** | 2026-11-26 | <details><summary>Accep...</summary><p>Accepted at NeurIPS 2026. 31 pages including appendices, 3 figures</p></details> |
+| **[Machine Learning-Driven RAG System Design](https://arxiv.org/abs/2611.36150v1)** | 2026-11-26 |  |
+| **[Federated Agentic RAG for Service Policy Consultation](https://arxiv.org/abs/2611.35738v1)** | 2026-11-26 | <details><summary>Autho...</summary><p>Author preprint based on the manuscript first submitted to AJCAI 2026. The proceedings version was accepted at AJCAI 2026</p></details> |
 | **[AdaTutoRank: Learning to Rerank Document Sets via Adaptive Tutoring Optimization for RAG and Deep Research](https://arxiv.org/abs/2609.32472v3)** | 2026-11-25 | <details><summary>Proje...</summary><p>Project Page: https://adatutorank.github.io/</p></details> |
 | **[CA-RAG: Constraint-Aligned Retrieval for Structurally Faithful Long-Form Generation](https://arxiv.org/abs/2611.33497v1)** | 2026-11-24 | <details><summary>18 pa...</summary><p>18 pages (including appendix), 5 figures</p></details> |
 | **[Unjamming Deferrals: Supporting Students Through JAMN Bot, a Mobile RAG-Grounded Policy Assistant](https://arxiv.org/abs/2611.32266v1)** | 2026-11-24 | <details><summary>Exten...</summary><p>Extended version of a paper published in the proceedings of IEEE SmartEdu 2026 (2026 IEEE Smart World Congress), pp. 810-817. 12 pages, 4 figures, 7 tables. Benchmark and code: https://github.com/JAMNSoftware/jamn-rag-benchmark</p></details> |
@@ -36,9 +41,4 @@ labels: documentation
 | **[Cross-modal RAG: Sub-dimensional Text-to-Image Retrieval-Augmented Generation](https://arxiv.org/abs/2505.21956v4)** | 2026-11-23 | <details><summary>Accep...</summary><p>Accepted to EACL 2027</p></details> |
 | **[CogRAG: Tackling Heterogeneous Cognitive Demands in RAG via Stratified Retrieval and Reasoning](https://arxiv.org/abs/2604.25928v3)** | 2026-11-22 |  |
 | **[Beyond Single-Turn Privacy: Training-Data Leakage in Conversational RAG](https://arxiv.org/abs/2611.28748v1)** | 2026-11-21 |  |
-| **[DM-Lab at TREC 2026 RAG: Multi-Query Retrieval, Ensemble Judging, and Claim-Pack Generation](https://arxiv.org/abs/2611.28233v1)** | 2026-11-20 | <details><summary>8 pag...</summary><p>8 pages, 1 figure, 8 tables. TREC 2026 RAG Track. Code: https://github.com/Elyasirankhah/TREC-RAG-2026</p></details> |
-| **[Detecting Word-Substitution Poisoning of a RAG Knowledge Base with Relative Entropy and Runtime Verification](https://arxiv.org/abs/2611.27410v1)** | 2026-11-20 |  |
-| **[RAG Makes Guardrails Brittle? Investigating Robustness of Guardrails under RAG-style Contexts](https://arxiv.org/abs/2510.05310v2)** | 2026-11-20 |  |
-| **[When Is Additional Retrieval Worthwhile? A Cost-Aware Study of Evidence Gain and Answer Reliability in RAG](https://arxiv.org/abs/2610.37358v2)** | 2026-11-19 |  |
-| **[AutoRAGBench: A Benchmark for LLM Agents Automating RAG System Development](https://arxiv.org/abs/2611.25582v1)** | 2026-11-19 |  |
 
