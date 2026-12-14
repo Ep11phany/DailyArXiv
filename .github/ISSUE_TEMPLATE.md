@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - December 11, 2026
+title: Latest 15 Papers - December 15, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -7,21 +7,21 @@ labels: documentation
 ## Large Language Model
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection](https://arxiv.org/abs/2612.15449v1)** | 2026-12-09 |  |
-| **[TransLatent: A Unified Coordinate Frame for the Shared Geometry of Residual Layer Activations in Language Models](https://arxiv.org/abs/2612.09098v2)** | 2026-12-09 |  |
-| **[T2D: Target-to-Draft Model Pruning & Adaptation for Efficient Speculative Decoding](https://arxiv.org/abs/2610.34103v3)** | 2026-12-09 |  |
-| **[A Spatially Structured Field-to-LLM Interface for Scientific Numerical Reasoning](https://arxiv.org/abs/2612.15417v1)** | 2026-12-09 |  |
-| **[From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail](https://arxiv.org/abs/2612.15411v1)** | 2026-12-09 |  |
-| **[Scaling Down the Scaling Laws: Parameter Efficiency and Compute-Optimal Training in Resource-Constrained Large Language Models](https://arxiv.org/abs/2610.06387v3)** | 2026-12-09 |  |
-| **[MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing](https://arxiv.org/abs/2612.15402v1)** | 2026-12-09 |  |
-| **[SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs](https://arxiv.org/abs/2612.15396v1)** | 2026-12-09 | 20 pages |
-| **[cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents](https://arxiv.org/abs/2612.15388v1)** | 2026-12-09 |  |
-| **[FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs](https://arxiv.org/abs/2612.15379v1)** | 2026-12-09 |  |
-| **[Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups](https://arxiv.org/abs/2612.15369v1)** | 2026-12-09 | <details><summary>Worki...</summary><p>Working paper. 37 pages, 5 figures, 43 tables</p></details> |
-| **[DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation](https://arxiv.org/abs/2612.15364v1)** | 2026-12-09 |  |
-| **[Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352v1)** | 2026-12-09 | <details><summary>Proje...</summary><p>Project Page: www.robot-daily-exam.com</p></details> |
-| **[Crowd-OM: Crowdsourcing for Ontology Matching Validation](https://arxiv.org/abs/2605.12226v7)** | 2026-12-09 | 13 pages, 7 figures |
-| **[Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play](https://arxiv.org/abs/2612.15329v1)** | 2026-12-09 | <details><summary>71 pa...</summary><p>71 pages, 10 figures, 25 tables</p></details> |
+| **[ArcheOne-3D: Grounding Any 3D Object in the Wild](https://arxiv.org/abs/2612.19038v1)** | 2026-12-11 | <details><summary>The c...</summary><p>The code is available at \url{https://github.com/ArcheOne-AI/ArcheOne-3D}</p></details> |
+| **[PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics](https://arxiv.org/abs/2612.19022v1)** | 2026-12-11 |  |
+| **[HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering](https://arxiv.org/abs/2612.19018v1)** | 2026-12-11 | <details><summary>Exten...</summary><p>Extended version of the paper accepted at AAAI-27. 19 pages, 3 figures</p></details> |
+| **[Privacy Practices of Browser Agents](https://arxiv.org/abs/2512.07725v2)** | 2026-12-11 |  |
+| **[TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators](https://arxiv.org/abs/2612.18973v1)** | 2026-12-11 |  |
+| **[Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision](https://arxiv.org/abs/2612.18963v1)** | 2026-12-11 | <details><summary>16 pa...</summary><p>16 pages, 4 figures, 14 tables. Accepted at the AAAI-27 Workshop on Neuro-Symbolic AI in Large Foundation Models (NeSy-FM), non-archival</p></details> |
+| **[Text Preprocessing for Red Teaming of Large Language Models](https://arxiv.org/abs/2612.18946v1)** | 2026-12-11 | <details><summary>27 pa...</summary><p>27 pages, 13 figures, 8 tables</p></details> |
+| **[Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models](https://arxiv.org/abs/2612.18866v1)** | 2026-12-11 |  |
+| **[Argox: A Framework for Securing Large Language Models from Model Inversion Attacks](https://arxiv.org/abs/2612.18849v1)** | 2026-12-11 | <details><summary>Accep...</summary><p>Accepted in PST 2026 conference</p></details> |
+| **[BotzoneBench: Calibrated External Anchors for Evaluating LLM Strategic Agents](https://arxiv.org/abs/2602.13214v2)** | 2026-12-11 |  |
+| **[Axiomatic Bridge Worlds: A Resource for Evaluating Conceptual Bridge Formation in Large Language Models](https://arxiv.org/abs/2612.18807v1)** | 2026-12-11 |  |
+| **[APCD: Adaptive Path-Contrastive Decoding for Reliable Large Language Model Generation](https://arxiv.org/abs/2605.09492v4)** | 2026-12-11 | <details><summary>Accep...</summary><p>Accepted for publication in Expert Systems with Applications. Author accepted manuscript; 25 pages</p></details> |
+| **[Adaptive Student's t-Distribution Explosions for the Fireworks Algorithm](https://arxiv.org/abs/2506.08484v2)** | 2026-12-11 |  |
+| **[Comparing Implicit and Explicit Language Attitudes toward the Dutch multiethnolect Straattaal in Humans and Large Language Models](https://arxiv.org/abs/2611.22335v2)** | 2026-12-11 |  |
+| **[Who Is the Regression About? Auditing AI-Labeled Treatments When Effects Differ](https://arxiv.org/abs/2611.21207v3)** | 2026-12-11 |  |
 
 ## RAG
 | **Title** | **Date** | **Comment** |
