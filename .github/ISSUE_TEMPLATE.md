@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - December 16, 2026
+title: Latest 15 Papers - December 17, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -7,25 +7,29 @@ labels: documentation
 ## Large Language Model
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[ReSight: Agentic Tracking for Referring Video Object Segmentation](https://arxiv.org/abs/2612.25148v1)** | 2026-12-15 |  |
-| **[Rethinking KV Cache Eviction for Agentic LLM Serving](https://arxiv.org/abs/2611.00391v2)** | 2026-12-15 |  |
-| **[CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context](https://arxiv.org/abs/2612.25099v1)** | 2026-12-15 | <details><summary>18 pa...</summary><p>18 pages, 2 figures, 8 tables</p></details> |
-| **[Estimating LLM Serving Latency Near and Beyond the Training Data](https://arxiv.org/abs/2612.25078v1)** | 2026-12-15 | <details><summary>Code:...</summary><p>Code: https://github.com/ymoslem/ServeRoofline</p></details> |
-| **[Digital personas, human biases: Measuring math-related gender biases and anxiety in LLMs](https://arxiv.org/abs/2612.25052v1)** | 2026-12-15 |  |
-| **[ArguSway: Priors, Not Arguments, Drive Stance Change in Multi-Agent Political Debate Between Large Language Models](https://arxiv.org/abs/2612.24974v1)** | 2026-12-15 | <details><summary>12 pa...</summary><p>12 pages, 9 figures, 3 tables. Code and data: https://github.com/sakhadib/LLM-ArguSway. Project page: https://sakhadib.github.io/ArguSway/</p></details> |
-| **[RHyVE: Competence-Aware Verification and Phase-Aware Deployment for LLM-Generated Reward Hypotheses](https://arxiv.org/abs/2604.28056v2)** | 2026-12-15 | <details><summary>The a...</summary><p>The authors have withdrawn this manuscript after reassessing the experimental evaluation and concluding that the current empirical evidence is insufficient to support the full scope of the claims made in the paper</p></details> |
-| **[Is It Time for the Renaissance of Salient Object Detection in the Era of MLLMs?](https://arxiv.org/abs/2607.29222v3)** | 2026-12-15 | <details><summary>Accep...</summary><p>Accepted to AAAI 2027</p></details> |
-| **[MaxKernel: Agentic Kernel Generation for TPUs](https://arxiv.org/abs/2609.04523v3)** | 2026-12-15 | <details><summary>14 pa...</summary><p>14 pages, 6 figures, 4 tables</p></details> |
-| **[Hidden Confidence: Certified LLM Judgment via Adaptive Representation Search](https://arxiv.org/abs/2612.24822v1)** | 2026-12-15 | <details><summary>Exten...</summary><p>Extended version of the paper accepted at AAAI 2027. Project page at https://hidden-confidence.github.io/</p></details> |
-| **[Closed-loop discovery of fluorinated electrolyte additives for high-voltage lithium-metal batteries with expert-guided large language models](https://arxiv.org/abs/2611.40689v2)** | 2026-12-15 | <details><summary>18 pa...</summary><p>18 pages, 6 figures. Supplementary Information is provided as an ancillary file. Code: https://github.com/AI4QC/FLEX. Platform: https://flex.qcatlab.com</p></details> |
-| **[Multimodal Methods for Analyzing Learning and Training Environments: A Systematic Literature Review](https://arxiv.org/abs/2408.14491v3)** | 2026-12-15 | <details><summary>Submi...</summary><p>Submitted to ACM Computing Surveys. Currently under review as a minor revision</p></details> |
-| **[How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents](https://arxiv.org/abs/2612.24761v1)** | 2026-12-15 |  |
-| **[Steering by Osmosis: LLM Behavior Can Be Implicitly Steered Through Context](https://arxiv.org/abs/2612.14954v2)** | 2026-12-15 |  |
-| **[Debate to Deceive: Poisoning LLM's Fact-Checking via Game-Theoretic Multi-Agent Debate](https://arxiv.org/abs/2611.08756v2)** | 2026-12-15 |  |
+| **[Object-side Representation Engineering: Social Representations and their Function in Large Language Models](https://arxiv.org/abs/2612.27167v1)** | 2026-12-16 | <details><summary>34 pa...</summary><p>34 pages, 14 figures, 8 tables</p></details> |
+| **[PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking](https://arxiv.org/abs/2612.27116v1)** | 2026-12-16 |  |
+| **[NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex](https://arxiv.org/abs/2612.27110v1)** | 2026-12-16 | <details><summary>50 pa...</summary><p>50 pages, 7 figures, 28 tables. Submitted to the Journal of Data-centric Machine Learning Research (DMLR). Code: https://github.com/gdiaz95/Synthetic_data_generation_llm</p></details> |
+| **[Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech](https://arxiv.org/abs/2612.27098v1)** | 2026-12-16 | <details><summary>25 pa...</summary><p>25 pages, 6 figures, 15 tables, including appendices. Project page: https://skywalker-yqz.github.io/SkydiveDuo/ Code: https://github.com/Skywalker-yqz/SkydiveDuo Model: https://huggingface.co/Skywalker0410/SkydiveDuo</p></details> |
+| **[SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages](https://arxiv.org/abs/2612.27083v1)** | 2026-12-16 | <details><summary>27 pa...</summary><p>27 pages, 8 figures, 11 tables</p></details> |
+| **[Are we aligned yet?](https://arxiv.org/abs/2612.27075v1)** | 2026-12-16 | <details><summary>Accep...</summary><p>Accepted at the Workshop on Unifying Representations in Neural Models (UniReps 2026)</p></details> |
+| **[Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage](https://arxiv.org/abs/2612.27016v1)** | 2026-12-16 |  |
+| **[Learner Insight Tracing: Natural Language Knowledge States that Predict Future Work](https://arxiv.org/abs/2612.27012v1)** | 2026-12-16 | <details><summary>Accep...</summary><p>Accepted for publication in the Journal of Learning Analytics (LAK 2027 full research paper). 15 pages, 3 figures</p></details> |
+| **[Semantics over structure - on the importance of Grounding Concept Embeddings](https://arxiv.org/abs/2612.26993v1)** | 2026-12-16 | 14 pages, 13 figures |
+| **[VideoScale: Uncovering Decisive Moments by Tracking Evidence Balance in Long Video Understanding](https://arxiv.org/abs/2612.26985v1)** | 2026-12-16 | <details><summary>14 pa...</summary><p>14 pages, 10 figures, 11 tables</p></details> |
+| **[Control-Compute Governance in Agentic AI-RAN: AI Agents as Both Controllers and Workloads](https://arxiv.org/abs/2610.04578v2)** | 2026-12-16 | <details><summary>7 pag...</summary><p>7 pages, 4 figures. This work has been submitted to the IEEE for possible publication after a major revision</p></details> |
+| **[Not All Dot Products Are Equal: The Hidden MMA Arithmetic Design Space Drives Cross-Architecture LLM Inference Gaps](https://arxiv.org/abs/2612.26952v1)** | 2026-12-16 | 16 pages, 11 figures |
+| **[Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops](https://arxiv.org/abs/2612.26944v1)** | 2026-12-16 |  |
+| **[Human brain maps shape psychological response profiles in LLMs](https://arxiv.org/abs/2612.26929v1)** | 2026-12-16 | <details><summary>28 pa...</summary><p>28 pages, 5 figures, plus 14 pages of supplementary information. Code and data: https://github.com/leoseak2/Brain_targeted_LoRA_finetuning</p></details> |
+| **[A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems](https://arxiv.org/abs/2612.14007v2)** | 2026-12-16 | <details><summary>Code:...</summary><p>Code: https://github.com/YinhanHe123/ICLR2027-Deconfounded-Memory-Mechanism</p></details> |
 
 ## RAG
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Optimizing RAG Performance through Regime-Dependent Causal Modeling](https://arxiv.org/abs/2612.26285v1)** | 2026-12-16 |  |
+| **[CMT-RAG: Complementary Memory Traces for Multi-turn Multi-hop RAG](https://arxiv.org/abs/2607.26470v3)** | 2026-12-16 |  |
+| **[RAG-Stack: Co-Optimizing RAG Serving Performance and Quality](https://arxiv.org/abs/2608.03487v2)** | 2026-12-16 | <details><summary>To ap...</summary><p>To appear in VLDB 2027</p></details> |
+| **[Private-RAG: Answering Multiple Queries with LLMs while Keeping Your Data Differentially Private](https://arxiv.org/abs/2511.07637v2)** | 2026-12-15 |  |
 | **[Form Bias in Information Retrieval and RAG: Preferences, Mechanisms, Mitigations, and Challenges](https://arxiv.org/abs/2612.24877v1)** | 2026-12-15 | <details><summary>Accep...</summary><p>Accepted by AAAI 2027 Workshop on New Frontiers in Information Retrieval (FrontierIR)</p></details> |
 | **[ALEX: Adaptive Legal RAG via Complexity-Aware Routing and Coherence-Driven Evidence Optimization](https://arxiv.org/abs/2612.14550v2)** | 2026-12-15 | <details><summary>Accep...</summary><p>Accepted to AAAI 2027 (Main Track). Full version with appendix: https://github.com/mossatelier/ALEX-LegalQA</p></details> |
 | **[SieveVL: Dual-Granularity Evidence Selection with Calibrated Abstention for Multimodal RAG](https://arxiv.org/abs/2611.40413v2)** | 2026-12-15 |  |
@@ -37,8 +41,4 @@ labels: documentation
 | **[ROPE: Relational Orchestration of Parallel Evidence for Multi-Hop RAG](https://arxiv.org/abs/2612.15038v1)** | 2026-12-09 | <details><summary>Accep...</summary><p>Accepted at AAAI 2027. Extended version with technical appendices</p></details> |
 | **[Anchor Where the Student Goes: Teacher-Regularized RL for English-Evidence Cross-Lingual RAG](https://arxiv.org/abs/2607.02966v3)** | 2026-12-09 |  |
 | **[Automated Arabic Employment Contract Compliance Review under the Saudi Labor Law: The AraEmpCont Dataset and a Comparison of Fine-Tuning, RAG, and Hybrid LLM Approaches](https://arxiv.org/abs/2612.14920v1)** | 2026-12-09 | <details><summary>46 pa...</summary><p>46 pages, 8 figures, 5 tables. Dataset: https://doi.org/10.57967/hf/12324</p></details> |
-| **[GRIPS: Evidence-grounded RAG for Sustainable Public Procurement](https://arxiv.org/abs/2612.14742v1)** | 2026-12-09 |  |
-| **[Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification](https://arxiv.org/abs/2612.14537v1)** | 2026-12-09 |  |
-| **[Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies](https://arxiv.org/abs/2612.14093v1)** | 2026-12-08 | <details><summary>17 Pa...</summary><p>17 Pages, 5 Figures and 6 Tables</p></details> |
-| **[post-graph-rag: A PostgreSQL-Native Bi-Temporal Graph RAG Engine with Temporal Grounding at Synthesis](https://arxiv.org/abs/2608.24921v4)** | 2026-12-08 | <details><summary>39 pa...</summary><p>39 pages, 9 figures, 17 tables</p></details> |
 
