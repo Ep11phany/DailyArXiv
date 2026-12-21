@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - December 18, 2026
+title: Latest 15 Papers - December 21, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -7,21 +7,21 @@ labels: documentation
 ## Large Language Model
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking](https://arxiv.org/abs/2612.29448v1)** | 2026-12-17 | <details><summary>AAAI'...</summary><p>AAAI'27 Main Conference</p></details> |
-| **[Harness Engineering in LLM Tool Use via Agent-Native Reusable Tool Primitives](https://arxiv.org/abs/2609.01736v2)** | 2026-12-17 | 30 pages |
-| **[Training Thermodynamic Language Models for Code by Semantic Mutational Learning](https://arxiv.org/abs/2612.29391v1)** | 2026-12-17 | <details><summary>Compl...</summary><p>Complete 1-to-1 bilingual code/molecular manuscript (Supplementary File S3) and code: [https://github.com/Reddy-BIIE-ETHZ/codeTLM](https://github.com/Reddy-BIIE-ETHZ/codeTLM) ; weights and 91.1M-variant benchmark: [https://huggingface.co/SFM-BIIE-ETHZ](https://huggingface.co/SFM-BIIE-ETHZ)</p></details> |
-| **[How Does RL Post-training Induce Skill Composition? A Case Study on Countdown](https://arxiv.org/abs/2512.01775v3)** | 2026-12-17 |  |
-| **[Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation](https://arxiv.org/abs/2612.29327v1)** | 2026-12-17 | <details><summary>Accep...</summary><p>Accepted at ICLR 2027. 64 pages, 31 figures, 33 tables</p></details> |
-| **[Self-Consolidating Language Models](https://arxiv.org/abs/2605.07076v3)** | 2026-12-17 | 10 pages |
-| **[MaxShapley: Towards Fair Context Attribution for Generative Search](https://arxiv.org/abs/2512.05958v3)** | 2026-12-17 |  |
-| **[Model Specializer: An Agentic System to Democratize LLM Fine-Tuning](https://arxiv.org/abs/2612.25603v2)** | 2026-12-17 |  |
-| **[Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026](https://arxiv.org/abs/2612.29308v1)** | 2026-12-17 |  |
-| **[FedGD: Group-Debiased Federated Learning for Personalized Reward Modeling](https://arxiv.org/abs/2608.01556v2)** | 2026-12-17 | <details><summary>Exten...</summary><p>Extended version of the paper accepted to KDD 2027 (Research Track). 22 pages</p></details> |
-| **[Large language models tailor political information to users' stated and inferred beliefs](https://arxiv.org/abs/2612.29217v1)** | 2026-12-17 | <details><summary>Manus...</summary><p>Manuscript: 23 pages, 5 figures. SI: 98 pages</p></details> |
-| **[Axiomatic Bridge Worlds: A Resource for Evaluating Conceptual Bridge Formation in Large Language Models](https://arxiv.org/abs/2612.18807v2)** | 2026-12-17 | <details><summary>Accep...</summary><p>Accepted to AAAI-27 Main Technical Track</p></details> |
-| **[Distribution-Based Synthetic Responses Support Psychometric Item Pretesting](https://arxiv.org/abs/2612.29211v1)** | 2026-12-17 |  |
-| **[TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery](https://arxiv.org/abs/2612.29210v1)** | 2026-12-17 |  |
-| **[Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets](https://arxiv.org/abs/2612.29203v1)** | 2026-12-17 |  |
+| **[SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions](https://arxiv.org/abs/2612.31328v1)** | 2026-12-18 |  |
+| **[SWAN-AISQL: Relational Techniques for Efficient Semantic Query Execution](https://arxiv.org/abs/2612.10198v2)** | 2026-12-18 |  |
+| **[El Agente Gráfico: A Semantic Execution Runtime for Scientific Agents](https://arxiv.org/abs/2602.17902v3)** | 2026-12-18 |  |
+| **[LARVAE: Lightweight Aligned Residual Variational Autoencoders](https://arxiv.org/abs/2612.31244v1)** | 2026-12-18 | <details><summary>8 pag...</summary><p>8 pages, 4 figures, 2 tables. Code: https://github.com/LevonnPapikyan/adapter-residual-vae</p></details> |
+| **[LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions](https://arxiv.org/abs/2612.31206v1)** | 2026-12-18 | <details><summary>19 pa...</summary><p>19 pages, 6 tables, 5 figures, under review</p></details> |
+| **[Easy Scaling with Batched Transformers](https://arxiv.org/abs/2612.31170v1)** | 2026-12-18 | 28 pages, 6 figures |
+| **[AI Negotiators on eBay: Market Data versus General Intelligence](https://arxiv.org/abs/2612.31168v1)** | 2026-12-18 | 53 pages, 8 figures |
+| **[Villanova-2B: European Open Multilingual and Multimodal Language Models](https://arxiv.org/abs/2612.31152v1)** | 2026-12-18 | <details><summary>16 pa...</summary><p>16 pages, 11 tables. CLiC-it 2026: Twelfth Italian Conference on Computational Linguistics, September 14-16, 2026, Palermo, Italy</p></details> |
+| **[PolyClone: Probe-Anchored Multi-Domain Model Extraction](https://arxiv.org/abs/2612.31139v1)** | 2026-12-18 | <details><summary>15 pa...</summary><p>15 pages, 4 figures, 2 tables</p></details> |
+| **[CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions](https://arxiv.org/abs/2612.31127v1)** | 2026-12-18 | <details><summary>Paper...</summary><p>Paper submitted to the Knowledge Engineering Review for revision</p></details> |
+| **[Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models](https://arxiv.org/abs/2612.18866v2)** | 2026-12-18 |  |
+| **[Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving](https://arxiv.org/abs/2612.31105v1)** | 2026-12-18 |  |
+| **[Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference](https://arxiv.org/abs/2612.31103v1)** | 2026-12-18 |  |
+| **[Small fine-tuned language models can be used to infer hidden personal information from people](https://arxiv.org/abs/2612.31094v1)** | 2026-12-18 |  |
+| **[Enhancing LLM-Based Code Translation with Calibrated Multi-Semantic Representations](https://arxiv.org/abs/2606.11863v2)** | 2026-12-18 |  |
 
 ## RAG
 | **Title** | **Date** | **Comment** |
