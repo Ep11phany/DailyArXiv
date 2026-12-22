@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - December 21, 2026
+title: Latest 15 Papers - December 22, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -7,25 +7,32 @@ labels: documentation
 ## Large Language Model
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions](https://arxiv.org/abs/2612.31328v1)** | 2026-12-18 |  |
-| **[SWAN-AISQL: Relational Techniques for Efficient Semantic Query Execution](https://arxiv.org/abs/2612.10198v2)** | 2026-12-18 |  |
-| **[El Agente Gráfico: A Semantic Execution Runtime for Scientific Agents](https://arxiv.org/abs/2602.17902v3)** | 2026-12-18 |  |
-| **[LARVAE: Lightweight Aligned Residual Variational Autoencoders](https://arxiv.org/abs/2612.31244v1)** | 2026-12-18 | <details><summary>8 pag...</summary><p>8 pages, 4 figures, 2 tables. Code: https://github.com/LevonnPapikyan/adapter-residual-vae</p></details> |
-| **[LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions](https://arxiv.org/abs/2612.31206v1)** | 2026-12-18 | <details><summary>19 pa...</summary><p>19 pages, 6 tables, 5 figures, under review</p></details> |
-| **[Easy Scaling with Batched Transformers](https://arxiv.org/abs/2612.31170v1)** | 2026-12-18 | 28 pages, 6 figures |
-| **[AI Negotiators on eBay: Market Data versus General Intelligence](https://arxiv.org/abs/2612.31168v1)** | 2026-12-18 | 53 pages, 8 figures |
-| **[Villanova-2B: European Open Multilingual and Multimodal Language Models](https://arxiv.org/abs/2612.31152v1)** | 2026-12-18 | <details><summary>16 pa...</summary><p>16 pages, 11 tables. CLiC-it 2026: Twelfth Italian Conference on Computational Linguistics, September 14-16, 2026, Palermo, Italy</p></details> |
-| **[PolyClone: Probe-Anchored Multi-Domain Model Extraction](https://arxiv.org/abs/2612.31139v1)** | 2026-12-18 | <details><summary>15 pa...</summary><p>15 pages, 4 figures, 2 tables</p></details> |
-| **[CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions](https://arxiv.org/abs/2612.31127v1)** | 2026-12-18 | <details><summary>Paper...</summary><p>Paper submitted to the Knowledge Engineering Review for revision</p></details> |
-| **[Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models](https://arxiv.org/abs/2612.18866v2)** | 2026-12-18 |  |
-| **[Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving](https://arxiv.org/abs/2612.31105v1)** | 2026-12-18 |  |
-| **[Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference](https://arxiv.org/abs/2612.31103v1)** | 2026-12-18 |  |
-| **[Small fine-tuned language models can be used to infer hidden personal information from people](https://arxiv.org/abs/2612.31094v1)** | 2026-12-18 |  |
-| **[Enhancing LLM-Based Code Translation with Calibrated Multi-Semantic Representations](https://arxiv.org/abs/2606.11863v2)** | 2026-12-18 |  |
+| **[Meaning Changes: Creating French Corpora of Discourse Connectives and Relations across Genres](https://arxiv.org/abs/2612.35336v1)** | 2026-12-21 |  |
+| **[Beyond Retrieval: Progressive Latent Memory Evolution for Streaming Video Understanding](https://arxiv.org/abs/2609.04131v2)** | 2026-12-21 |  |
+| **[Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task](https://arxiv.org/abs/2612.35319v1)** | 2026-12-21 | <details><summary>24 pa...</summary><p>24 pages, 11 figures, 12 tables</p></details> |
+| **[Don't Repeat Yourself: Self-Supervised Fine-Tuning for Coverage](https://arxiv.org/abs/2609.31688v3)** | 2026-12-21 | <details><summary>23 pa...</summary><p>23 pages, including references and appendices. v2: corrected appendix ablation, figure and formatting fixes. v3: updated following ICLR rebuttal</p></details> |
+| **[Many Model Thinkers: Evaluating LLM Decision-Making using Multiple Points of View](https://arxiv.org/abs/2612.35294v1)** | 2026-12-21 | <details><summary>Works...</summary><p>Workshop on Mental Models in Human-AI Interaction, February 08, 2027, Helsinki, Finland</p></details> |
+| **[Rationalizing Large Language Model Bargaining Behavior via the Geometry of Equilibrium-Compatible Preferences](https://arxiv.org/abs/2612.35288v1)** | 2026-12-21 |  |
+| **[Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity](https://arxiv.org/abs/2612.35267v1)** | 2026-12-21 | <details><summary>56 pa...</summary><p>56 pages, 9 figures, 41 tables. Project page: https://llm-creativity.github.io/</p></details> |
+| **[ORACLE: A Concurrency-Aware Routing and Scheduling Mechanism for Agentic AI](https://arxiv.org/abs/2607.22465v5)** | 2026-12-21 |  |
+| **[NetPilot: A Tool-Augmented LLM Agent for Gate-Level Netlist Analysis and Transformation](https://arxiv.org/abs/2612.35246v1)** | 2026-12-21 | 8 pages, 4 figures |
+| **[Uncovering the Agentic Cost of Low-Rank Compression](https://arxiv.org/abs/2612.27611v2)** | 2026-12-21 |  |
+| **[Object-side Representation Engineering: Social Representations and their Function in Large Language Models](https://arxiv.org/abs/2612.27167v2)** | 2026-12-21 | <details><summary>34 pa...</summary><p>34 pages, 14 figures, 8 tables</p></details> |
+| **[HoloAgent-1 Technical Report](https://arxiv.org/abs/2612.35204v1)** | 2026-12-21 |  |
+| **[Recovery Misread as Relapse: Benchmarking Temporal Trajectory Blindness in Social Media Mental Health Screening](https://arxiv.org/abs/2612.35202v1)** | 2026-12-21 |  |
+| **[When Accuracy Misleads: Distribution Sensitivity and Metric Reliability in Training-Free Fact Verification](https://arxiv.org/abs/2612.35199v1)** | 2026-12-21 | <details><summary>7 pag...</summary><p>7 pages, 3 figures, 8 tables. Preliminary results were presented at the 2026 Student Research Forum (SVNCKH 2026), held in conjunction with RIVF 2026, Hanoi, Vietnam</p></details> |
+| **[Learning from Saturated Data: Signals Beyond Correctness for LLM Training](https://arxiv.org/abs/2606.01436v2)** | 2026-12-21 | 25 pages, 5 figures |
 
 ## RAG
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[SPAR: Selective and Proactive RAG for Low-Latency Streaming SpeechLLMs](https://arxiv.org/abs/2612.35317v1)** | 2026-12-21 |  |
+| **[ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education](https://arxiv.org/abs/2612.34804v1)** | 2026-12-21 | <details><summary>30 pa...</summary><p>30 pages, 12 figures, 18 tables</p></details> |
+| **[A Hippocampus-Inspired Node Index for Biomedical RAG: What Helped and What Did Not on a Small, Lexically Strong Benchmark](https://arxiv.org/abs/2612.34231v1)** | 2026-12-21 |  |
+| **[HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing](https://arxiv.org/abs/2612.34002v1)** | 2026-12-21 | <details><summary>Accep...</summary><p>Accepted by AAAI 2027</p></details> |
+| **[Do RAG pipelines benefit from query-biased snippets?](https://arxiv.org/abs/2612.33889v1)** | 2026-12-21 | <details><summary>Accep...</summary><p>Accepted at ECIR 2027 (short paper). 9 pages, 1 figure</p></details> |
+| **[Reading Beyond OCR Noise: Robust Cross-Lingual RAG for Legislative Archives](https://arxiv.org/abs/2610.35240v2)** | 2026-12-19 | <details><summary>15 pa...</summary><p>15 pages, 7 figures,3 tables,CVIP 2026</p></details> |
+| **[PocketGraph: Just-in-Time Knowledge Graphs for Efficient RAG](https://arxiv.org/abs/2612.31845v1)** | 2026-12-19 |  |
 | **[What Did You Retrieve? Recovering Query Routing from Shared RAG Vector Indices](https://arxiv.org/abs/2612.27538v1)** | 2026-12-16 | 31 pages, 12 figures |
 | **[Optimizing RAG Performance through Regime-Dependent Causal Modeling](https://arxiv.org/abs/2612.26285v1)** | 2026-12-16 |  |
 | **[CMT-RAG: Complementary Memory Traces for Multi-turn Multi-hop RAG](https://arxiv.org/abs/2607.26470v3)** | 2026-12-16 |  |
@@ -34,11 +41,4 @@ labels: documentation
 | **[Form Bias in Information Retrieval and RAG: Preferences, Mechanisms, Mitigations, and Challenges](https://arxiv.org/abs/2612.24877v1)** | 2026-12-15 | <details><summary>Accep...</summary><p>Accepted by AAAI 2027 Workshop on New Frontiers in Information Retrieval (FrontierIR)</p></details> |
 | **[ALEX: Adaptive Legal RAG via Complexity-Aware Routing and Coherence-Driven Evidence Optimization](https://arxiv.org/abs/2612.14550v2)** | 2026-12-15 | <details><summary>Accep...</summary><p>Accepted to AAAI 2027 (Main Track). Full version with appendix: https://github.com/mossatelier/ALEX-LegalQA</p></details> |
 | **[SieveVL: Dual-Granularity Evidence Selection with Calibrated Abstention for Multimodal RAG](https://arxiv.org/abs/2611.40413v2)** | 2026-12-15 |  |
-| **[Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning](https://arxiv.org/abs/2612.05414v2)** | 2026-12-14 | <details><summary>14 pa...</summary><p>14 pages (IEEE TKDE two-column format) + 3-page ancillary supplement.pdf; v2 (Ontology-RAG v1.3.0): zero-LLM Light Mode reaches 87.32% 3-benchmark Macro R@5 (surpassing 70B+7B HippoRAG 2) and 82.66% MultiHop-RAG Hits@4 with -23% median CPU latency; live PostgreSQL+pgvector backend; artifact (67/67 SHA-256): https://github.com/WillCaptain/Ontology-RAG and https://doi.org/10.5281/zenodo.24768576</p></details> |
-| **[VetoRAG: Claim-Graph Defense against Misinformation in Long-Form RAG](https://arxiv.org/abs/2607.05069v2)** | 2026-12-14 | <details><summary>Revis...</summary><p>Revised and extended version of MIRAGE, renamed VetoRAG, with additional experiments and analyses. 26 pages, 7 figures, 24 tables</p></details> |
-| **[Divide and Poison: Dispersed RAG Poisoning Evades Similarity-Based Defenses](https://arxiv.org/abs/2612.19745v1)** | 2026-12-12 | <details><summary>Accep...</summary><p>Accepted at the 41st Annual AAAI Conference on Artificial Intelligence (AAAI-27)</p></details> |
-| **[Validate the Evaluator Before You Optimize: Scenario-Aware Diagnosis and Intervention for RAG-Based Software Systems](https://arxiv.org/abs/2612.19492v1)** | 2026-12-11 |  |
-| **[DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation](https://arxiv.org/abs/2612.15364v1)** | 2026-12-09 |  |
-| **[ROPE: Relational Orchestration of Parallel Evidence for Multi-Hop RAG](https://arxiv.org/abs/2612.15038v1)** | 2026-12-09 | <details><summary>Accep...</summary><p>Accepted at AAAI 2027. Extended version with technical appendices</p></details> |
-| **[Anchor Where the Student Goes: Teacher-Regularized RL for English-Evidence Cross-Lingual RAG](https://arxiv.org/abs/2607.02966v3)** | 2026-12-09 |  |
 
