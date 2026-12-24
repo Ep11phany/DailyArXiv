@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - December 23, 2026
+title: Latest 15 Papers - December 24, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -7,25 +7,28 @@ labels: documentation
 ## Large Language Model
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[Agentic Backdoors via Pretraining Poisoning](https://arxiv.org/abs/2610.37741v2)** | 2026-12-22 |  |
-| **[TokenCast: Forecasting Token Consumption During LLM Agent Execution](https://arxiv.org/abs/2609.35760v3)** | 2026-12-22 |  |
-| **[Cost-Effective Communication: An Auction-based Method for Language Agent Interaction](https://arxiv.org/abs/2511.13193v4)** | 2026-12-22 |  |
-| **[Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games](https://arxiv.org/abs/2612.37656v1)** | 2026-12-22 |  |
-| **[PurpAgent: Integrating Security Reasoning into Coding Agents](https://arxiv.org/abs/2612.37651v1)** | 2026-12-22 |  |
-| **[About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents](https://arxiv.org/abs/2612.37647v1)** | 2026-12-22 | <details><summary>45 pa...</summary><p>45 pages, 10 figures, including appendices</p></details> |
-| **[Differentiable Mixture-of-Agents Incentivizes Swarm Intelligence of Large Language Models](https://arxiv.org/abs/2605.15706v4)** | 2026-12-22 |  |
-| **[TimeART: Towards Agentic Time Series Reasoning via Tool-Augmentation](https://arxiv.org/abs/2601.13653v3)** | 2026-12-22 |  |
-| **[AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](https://arxiv.org/abs/2612.37607v1)** | 2026-12-22 | <details><summary>Accep...</summary><p>Accepted at ICLR 2027. Code: https://github.com/hungchun0201/attunekv-release</p></details> |
-| **[Multi-Turn LLM Evaluation via Dynamic Budget Allocation](https://arxiv.org/abs/2605.06605v8)** | 2026-12-22 |  |
-| **[Learning from Partially Corrected Labels: A Framework for Human-in-the-Loop Data Curation with Statistical Guarantees](https://arxiv.org/abs/2612.37605v1)** | 2026-12-22 |  |
-| **[Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning](https://arxiv.org/abs/2612.37604v1)** | 2026-12-22 |  |
-| **[DyCoke: Dynamic Compression of Tokens for Fast Video Large Language Models](https://arxiv.org/abs/2411.15024v4)** | 2026-12-22 | 13 pages, 7 figures |
-| **[Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning](https://arxiv.org/abs/2612.37570v1)** | 2026-12-22 | <details><summary>Accep...</summary><p>Accepted at ICLR 2027</p></details> |
-| **[MINAR: Mechanistic Interpretability for Neural Algorithmic Reasoning](https://arxiv.org/abs/2602.21442v2)** | 2026-12-22 | ICLR 2027 |
+| **[Dynamic Skill Lifecycle Management for Agentic Reinforcement Learning](https://arxiv.org/abs/2605.10923v4)** | 2026-12-23 | <details><summary>Imple...</summary><p>Implementation code is available at https://github.com/ejhshen/SLIM</p></details> |
+| **[Progressive Agent Skill Generation via Reinforcement Learning](https://arxiv.org/abs/2608.01678v5)** | 2026-12-23 | <details><summary>**Err...</summary><p>**Erratum to Figure 2(a)** [Error] In v1-v3, unclear labels on results in the same directory led us to use data that did not match the reported experiments. [Impact] Only this figure was affected. The methodology, other results, and conclusions remain unchanged. [Correction] In v4, we replotted the reward curves using the corresponding training records. We apologize for this oversight</p></details> |
+| **[A harness for evaluating coding agents that build surrogate models](https://arxiv.org/abs/2612.39727v1)** | 2026-12-23 | <details><summary>33 pa...</summary><p>33 pages, 16 figures, 8 tables</p></details> |
+| **[Verifiable Agentic Traffic Class: A Policed Quality-of-Service Mechanism for Agentic AI Traffic, Evaluated from Simulation to Real-Kernel Adversarial Testing](https://arxiv.org/abs/2611.14211v2)** | 2026-12-23 | <details><summary>Publi...</summary><p>Published in IEEE Access, DOI 10.1109/ACCESS.2026.3764024. CC BY 4.0. 21 pages</p></details> |
+| **[Session Master Kit: Running a Long-Lived Autonomous Loop](https://arxiv.org/abs/2612.39690v1)** | 2026-12-23 | <details><summary>GitHu...</summary><p>GitHub: https://github.com/lsliwko/session-master-kit</p></details> |
+| **[Learning Efficient Linguistic Protocols for Agent Communication](https://arxiv.org/abs/2612.39676v1)** | 2026-12-23 |  |
+| **[PixCLIP: Achieving Fine-grained Visual Language Understanding via Any-granularity Pixel-Text Alignment Learning](https://arxiv.org/abs/2511.04601v2)** | 2026-12-23 | Accepted by ICML |
+| **[Mid-Training Language Models on Raw Video](https://arxiv.org/abs/2610.11019v2)** | 2026-12-23 |  |
+| **[SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models](https://arxiv.org/abs/2612.39601v1)** | 2026-12-23 | 34 pages |
+| **[Minding in 360$^\circ$: Perceiving and Predicting Beyond the 2D Plane for Omni-Scene Understanding](https://arxiv.org/abs/2612.06828v2)** | 2026-12-23 |  |
+| **[Towards Supply Chain World Models: LLM-Driven Knowledge Graph Reasoning for Logically Consistent Synthetic Data Generation](https://arxiv.org/abs/2605.26823v2)** | 2026-12-23 | <details><summary>Code ...</summary><p>Code available at https://github.com/Yunbo-max/TabKG</p></details> |
+| **[Positional Inference for Stronger Attacks on Language Models](https://arxiv.org/abs/2612.39591v1)** | 2026-12-23 | <details><summary>Accep...</summary><p>Accepted at ICLR 2027</p></details> |
+| **[Crashtral: A Foundation Model for Full-Vehicle Crash Simulation](https://arxiv.org/abs/2612.04257v2)** | 2026-12-23 | <details><summary>Webpa...</summary><p>Webpage: https://mistral.ai/news/mistral-crash-dynamics</p></details> |
+| **[SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving](https://arxiv.org/abs/2612.39579v1)** | 2026-12-23 |  |
+| **[Mitigating Identity Essentialism in LLM Agents with Longitudinal Life Trajectories](https://arxiv.org/abs/2608.19621v4)** | 2026-12-23 | <details><summary>Accep...</summary><p>Accepted at AAAI 2027 (Oral). 20 pages, 7 figures</p></details> |
 
 ## RAG
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation](https://arxiv.org/abs/2612.38955v1)** | 2026-12-23 | <details><summary>19 pa...</summary><p>19 pages, 2 figures. Supplementary PDF included as an ancillary file. Dataset: https://doi.org/10.5281/zenodo.25562830</p></details> |
+| **[Hit-RAG: Learning to Reason with Long Contexts via Preference Alignment](https://arxiv.org/abs/2603.07023v2)** | 2026-12-23 | <details><summary>21 pa...</summary><p>21 pages, 2 figures, 6 tables</p></details> |
+| **[Overview of the NTCIR-19 R2C2 (RAG Responses: Confident and Correct?) Task](https://arxiv.org/abs/2612.38304v1)** | 2026-12-23 |  |
 | **[HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering](https://arxiv.org/abs/2612.37492v1)** | 2026-12-22 |  |
 | **[POT-RAG: Patch-Level Optimal Transport for Retrieval-Augmented Long Video Generation](https://arxiv.org/abs/2612.37429v1)** | 2026-12-22 | <details><summary>17 pa...</summary><p>17 pages, 9 figures, 6 tables. Project page: https://POT-RAG.github.io/POT-RAG/</p></details> |
 | **[Mutation Testing for Assessing RAG Pipeline Reliability: The System Prompt as the Primary Grounding Mechanism](https://arxiv.org/abs/2612.37218v1)** | 2026-12-22 | <details><summary>Accep...</summary><p>Accepted at QRS 2026 (26th IEEE Conference on Software Quality, Reliability, and Security), Florence, Italy, July 22-25, 2026. This is a preprint</p></details> |
@@ -38,7 +41,4 @@ labels: documentation
 | **[A Hippocampus-Inspired Node Index for Biomedical RAG: What Helped and What Did Not on a Small, Lexically Strong Benchmark](https://arxiv.org/abs/2612.34231v1)** | 2026-12-21 |  |
 | **[HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing](https://arxiv.org/abs/2612.34002v1)** | 2026-12-21 | <details><summary>Accep...</summary><p>Accepted by AAAI 2027</p></details> |
 | **[Do RAG pipelines benefit from query-biased snippets?](https://arxiv.org/abs/2612.33889v1)** | 2026-12-21 | <details><summary>Accep...</summary><p>Accepted at ECIR 2027 (short paper). 9 pages, 1 figure</p></details> |
-| **[Reading Beyond OCR Noise: Robust Cross-Lingual RAG for Legislative Archives](https://arxiv.org/abs/2610.35240v2)** | 2026-12-19 | <details><summary>15 pa...</summary><p>15 pages, 7 figures,3 tables,CVIP 2026</p></details> |
-| **[PocketGraph: Just-in-Time Knowledge Graphs for Efficient RAG](https://arxiv.org/abs/2612.31845v1)** | 2026-12-19 |  |
-| **[What Did You Retrieve? Recovering Query Routing from Shared RAG Vector Indices](https://arxiv.org/abs/2612.27538v1)** | 2026-12-16 | 31 pages, 12 figures |
 
