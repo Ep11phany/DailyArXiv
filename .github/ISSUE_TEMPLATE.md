@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - December 24, 2026
+title: Latest 15 Papers - December 25, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -7,25 +7,28 @@ labels: documentation
 ## Large Language Model
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[Dynamic Skill Lifecycle Management for Agentic Reinforcement Learning](https://arxiv.org/abs/2605.10923v4)** | 2026-12-23 | <details><summary>Imple...</summary><p>Implementation code is available at https://github.com/ejhshen/SLIM</p></details> |
-| **[Progressive Agent Skill Generation via Reinforcement Learning](https://arxiv.org/abs/2608.01678v5)** | 2026-12-23 | <details><summary>**Err...</summary><p>**Erratum to Figure 2(a)** [Error] In v1-v3, unclear labels on results in the same directory led us to use data that did not match the reported experiments. [Impact] Only this figure was affected. The methodology, other results, and conclusions remain unchanged. [Correction] In v4, we replotted the reward curves using the corresponding training records. We apologize for this oversight</p></details> |
-| **[A harness for evaluating coding agents that build surrogate models](https://arxiv.org/abs/2612.39727v1)** | 2026-12-23 | <details><summary>33 pa...</summary><p>33 pages, 16 figures, 8 tables</p></details> |
-| **[Verifiable Agentic Traffic Class: A Policed Quality-of-Service Mechanism for Agentic AI Traffic, Evaluated from Simulation to Real-Kernel Adversarial Testing](https://arxiv.org/abs/2611.14211v2)** | 2026-12-23 | <details><summary>Publi...</summary><p>Published in IEEE Access, DOI 10.1109/ACCESS.2026.3764024. CC BY 4.0. 21 pages</p></details> |
-| **[Session Master Kit: Running a Long-Lived Autonomous Loop](https://arxiv.org/abs/2612.39690v1)** | 2026-12-23 | <details><summary>GitHu...</summary><p>GitHub: https://github.com/lsliwko/session-master-kit</p></details> |
-| **[Learning Efficient Linguistic Protocols for Agent Communication](https://arxiv.org/abs/2612.39676v1)** | 2026-12-23 |  |
-| **[PixCLIP: Achieving Fine-grained Visual Language Understanding via Any-granularity Pixel-Text Alignment Learning](https://arxiv.org/abs/2511.04601v2)** | 2026-12-23 | Accepted by ICML |
-| **[Mid-Training Language Models on Raw Video](https://arxiv.org/abs/2610.11019v2)** | 2026-12-23 |  |
-| **[SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models](https://arxiv.org/abs/2612.39601v1)** | 2026-12-23 | 34 pages |
-| **[Minding in 360$^\circ$: Perceiving and Predicting Beyond the 2D Plane for Omni-Scene Understanding](https://arxiv.org/abs/2612.06828v2)** | 2026-12-23 |  |
-| **[Towards Supply Chain World Models: LLM-Driven Knowledge Graph Reasoning for Logically Consistent Synthetic Data Generation](https://arxiv.org/abs/2605.26823v2)** | 2026-12-23 | <details><summary>Code ...</summary><p>Code available at https://github.com/Yunbo-max/TabKG</p></details> |
-| **[Positional Inference for Stronger Attacks on Language Models](https://arxiv.org/abs/2612.39591v1)** | 2026-12-23 | <details><summary>Accep...</summary><p>Accepted at ICLR 2027</p></details> |
-| **[Crashtral: A Foundation Model for Full-Vehicle Crash Simulation](https://arxiv.org/abs/2612.04257v2)** | 2026-12-23 | <details><summary>Webpa...</summary><p>Webpage: https://mistral.ai/news/mistral-crash-dynamics</p></details> |
-| **[SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving](https://arxiv.org/abs/2612.39579v1)** | 2026-12-23 |  |
-| **[Mitigating Identity Essentialism in LLM Agents with Longitudinal Life Trajectories](https://arxiv.org/abs/2608.19621v4)** | 2026-12-23 | <details><summary>Accep...</summary><p>Accepted at AAAI 2027 (Oral). 20 pages, 7 figures</p></details> |
+| **[One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](https://arxiv.org/abs/2612.41456v1)** | 2026-12-24 | <details><summary>homep...</summary><p>homepage https://h-embodvis.github.io/Uspace/ , code https://github.com/H-EmbodVis/Uspace</p></details> |
+| **[CARROT: A Learned Cost-Constrained Retrieval Optimization System for RAG](https://arxiv.org/abs/2411.00744v3)** | 2026-12-24 |  |
+| **[Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure](https://arxiv.org/abs/2612.41435v1)** | 2026-12-24 | <details><summary>28 pa...</summary><p>28 pages, 10 figures, 4 tables. Code and proofs: https://github.com/MoGuanlin/Ramulus</p></details> |
+| **[ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies](https://arxiv.org/abs/2612.41434v1)** | 2026-12-24 | <details><summary>18 pa...</summary><p>18 pages, 11 figures, 5 tables. Technical report. First three authors contributed equally</p></details> |
+| **[Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](https://arxiv.org/abs/2612.41432v1)** | 2026-12-24 | 29 pages |
+| **[MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution](https://arxiv.org/abs/2612.41428v1)** | 2026-12-24 | <details><summary>Accep...</summary><p>Accepted by MultiRobust@AAAI-2027</p></details> |
+| **[Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss](https://arxiv.org/abs/2612.41406v1)** | 2026-12-24 | <details><summary>37 pa...</summary><p>37 pages, 5 figures, 17 tables. Addresses the same question as three earlier preprints of the author, with a different method and a different evaluation</p></details> |
+| **[Evaluating LLMs on Formal Models Coursework](https://arxiv.org/abs/2612.41384v1)** | 2026-12-24 | <details><summary>In Pr...</summary><p>In Proceedings ThEdu'25/'26, arXiv:2612.39040</p></details> |
+| **[Loop-JEPA: Training Large Language Models as Predictive Radar World Models](https://arxiv.org/abs/2611.32113v3)** | 2026-12-24 | <details><summary>44 pa...</summary><p>44 pages (18-page main + 26-page supplement), 38 figures, 31 tables. v3 adds 18-backbone external comparisons (LLM-JEPA, LoFT, MoLF), 12-18 s readout analysis, Virtual RIS and clutter controls, 306-direction handoffs, and Lean 4 formal verification. Project page: https://heute2004.github.io/loop-jepa-site/</p></details> |
+| **[DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support](https://arxiv.org/abs/2612.41344v1)** | 2026-12-24 |  |
+| **[NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale](https://arxiv.org/abs/2612.41334v1)** | 2026-12-24 | <details><summary>14 pa...</summary><p>14 pages, 8 figures, 5 tables</p></details> |
+| **[CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](https://arxiv.org/abs/2612.41332v1)** | 2026-12-24 | <details><summary>Proje...</summary><p>Project Page: https://cadflowbench.github.io/</p></details> |
+| **[Attention Mechanisms Perspective: Exploring LLM Processing of Graph-Structured Data](https://arxiv.org/abs/2505.02130v2)** | 2026-12-24 | ICML2025 Accept |
+| **[Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers](https://arxiv.org/abs/2612.41316v1)** | 2026-12-24 | <details><summary>Accep...</summary><p>Accepted at the 2026 IEEE International Conference on Big Data (IEEE BigData 2026)</p></details> |
+| **[Continuous Latent Diffusion Language Model](https://arxiv.org/abs/2605.06548v3)** | 2026-12-24 | <details><summary>99 pa...</summary><p>99 pages, 31 figures, 9 tables. Project page: https://hongcanguo.github.io/Cola-DLM/, NeurIPS2026 revised</p></details> |
 
 ## RAG
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[CARROT: A Learned Cost-Constrained Retrieval Optimization System for RAG](https://arxiv.org/abs/2411.00744v3)** | 2026-12-24 |  |
+| **[REFINE: RAG-based LLM Framework for Network Configuration](https://arxiv.org/abs/2612.41101v1)** | 2026-12-24 | 6 pages, 4 Figures |
+| **[Salience Induction in Multi-Hop RAG Agents: Truth-Preserving Binding Attacks and Defense](https://arxiv.org/abs/2607.17535v2)** | 2026-12-24 | <details><summary>Autho...</summary><p>Author accepted manuscript. Published in IEEE Transactions on Information Forensics and Security (TIFS), Early Access, 2026</p></details> |
 | **[DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation](https://arxiv.org/abs/2612.38955v1)** | 2026-12-23 | <details><summary>19 pa...</summary><p>19 pages, 2 figures. Supplementary PDF included as an ancillary file. Dataset: https://doi.org/10.5281/zenodo.25562830</p></details> |
 | **[Hit-RAG: Learning to Reason with Long Contexts via Preference Alignment](https://arxiv.org/abs/2603.07023v2)** | 2026-12-23 | <details><summary>21 pa...</summary><p>21 pages, 2 figures, 6 tables</p></details> |
 | **[Overview of the NTCIR-19 R2C2 (RAG Responses: Confident and Correct?) Task](https://arxiv.org/abs/2612.38304v1)** | 2026-12-23 |  |
@@ -38,7 +41,4 @@ labels: documentation
 | **[Are We Done with Multi-Hop RAG? An Evidence-Ladder Audit of Five QA Benchmarks](https://arxiv.org/abs/2612.35738v1)** | 2026-12-21 | <details><summary>Publi...</summary><p>Published at the European Conference on Information Retrieval (ECIR 2027)</p></details> |
 | **[SPAR: Selective and Proactive RAG for Low-Latency Streaming SpeechLLMs](https://arxiv.org/abs/2612.35317v1)** | 2026-12-21 |  |
 | **[ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education](https://arxiv.org/abs/2612.34804v1)** | 2026-12-21 | <details><summary>30 pa...</summary><p>30 pages, 12 figures, 18 tables</p></details> |
-| **[A Hippocampus-Inspired Node Index for Biomedical RAG: What Helped and What Did Not on a Small, Lexically Strong Benchmark](https://arxiv.org/abs/2612.34231v1)** | 2026-12-21 |  |
-| **[HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing](https://arxiv.org/abs/2612.34002v1)** | 2026-12-21 | <details><summary>Accep...</summary><p>Accepted by AAAI 2027</p></details> |
-| **[Do RAG pipelines benefit from query-biased snippets?](https://arxiv.org/abs/2612.33889v1)** | 2026-12-21 | <details><summary>Accep...</summary><p>Accepted at ECIR 2027 (short paper). 9 pages, 1 figure</p></details> |
 
