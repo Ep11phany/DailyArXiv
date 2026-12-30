@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - December 29, 2026
+title: Latest 15 Papers - December 30, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -7,25 +7,27 @@ labels: documentation
 ## Large Language Model
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[Large Language Models Can Edit Robot Policies in Weight Space](https://arxiv.org/abs/2612.14417v3)** | 2026-12-28 | <details><summary>18 pa...</summary><p>18 pages, 5 figures, 8 tables</p></details> |
-| **[SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs](https://arxiv.org/abs/2612.45349v1)** | 2026-12-28 | <details><summary>26 pa...</summary><p>26 pages, 3 figures, 5 tables. Extended version of a paper presented at IALP 2026 (doi:10.1109/IALP70789.2026.11787609). Submitted to the International Journal of Asian Language Processing (IJALP)</p></details> |
-| **[RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection](https://arxiv.org/abs/2612.45342v1)** | 2026-12-28 | ICLR 2027 |
-| **[Multimodal Methods for Analyzing Learning and Training Environments: A Systematic Literature Review](https://arxiv.org/abs/2408.14491v5)** | 2026-12-28 | <details><summary>Accep...</summary><p>Accepted to ACM Computing Surveys. In press. https://dl.acm.org/doi/10.1145/3877713</p></details> |
-| **[Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs](https://arxiv.org/abs/2612.45291v1)** | 2026-12-28 | 30 pages |
-| **[Scaling Agentic Capabilities via Grounded Interaction Synthesis](https://arxiv.org/abs/2606.02001v2)** | 2026-12-28 |  |
-| **[LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming](https://arxiv.org/abs/2612.45266v1)** | 2026-12-28 |  |
-| **[SinhalaLM: A Compute-Efficient Language Model Trained from Scratch for Sinhala](https://arxiv.org/abs/2612.45263v1)** | 2026-12-28 | <details><summary>6 pag...</summary><p>6 pages, 2 figures, 5 tables. Accepted version. Presented at the 10th SLAAI International Conference on Artificial Intelligence (SLAAI-ICAI 2026), University of Sri Jayewardenepura, Sri Lanka, November 2026</p></details> |
-| **[Falcon-H1: A Family of Hybrid-Head Language Models Redefining Efficiency and Performance](https://arxiv.org/abs/2507.22448v2)** | 2026-12-28 | <details><summary>Techn...</summary><p>Technical report of Falcon-H1 model series; V2 only rectified some authors' names</p></details> |
-| **[Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment](https://arxiv.org/abs/2612.45238v1)** | 2026-12-28 | <details><summary>ACL 2...</summary><p>ACL 2026. Revised version with experimental results and figures. Code and experimental logs are publicly available</p></details> |
-| **[SolidGeoGen: Advancing Multimodal Solid-Geometry and Spatial Reasoning through Verifiable Symbolic Generation](https://arxiv.org/abs/2612.45237v1)** | 2026-12-28 | Accepted to ICLR2027 |
-| **[A Bayesian Framework for Evaluating Large Language Models as Synthetic Participants](https://arxiv.org/abs/2612.35815v2)** | 2026-12-28 |  |
-| **[Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages](https://arxiv.org/abs/2612.45210v1)** | 2026-12-28 |  |
-| **[Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments](https://arxiv.org/abs/2612.45209v1)** | 2026-12-28 |  |
-| **[Benchmarking Zero-Shot RGB-Thermal Visual Grounding with Multimodal Large Language Models](https://arxiv.org/abs/2612.45206v1)** | 2026-12-28 | <details><summary>Techn...</summary><p>Technical Report. 27 Pages, 6 Figures, 14 Tables</p></details> |
+| **[Flash-dLLM: IO-Aware KV Caching and Parallel Decoding for Fast, Memory-Efficient Diffusion LLMs](https://arxiv.org/abs/2609.26796v2)** | 2026-12-29 | <details><summary>Accep...</summary><p>Accepted at NeurIPS 2026. This updated version includes additional experiments on Dream-v0-Base-7B. Code available at https://github.com/VILA-Lab/Flash-dLLM</p></details> |
+| **[Trojan Workers in Decentralized LLM Inference](https://arxiv.org/abs/2612.47153v1)** | 2026-12-29 | <details><summary>18 pa...</summary><p>18 pages, 4 figures, 4 tables</p></details> |
+| **[Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models](https://arxiv.org/abs/2612.47121v1)** | 2026-12-29 | <details><summary>12 pa...</summary><p>12 pages, 1 figure, 13 tables</p></details> |
+| **[Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models](https://arxiv.org/abs/2612.47103v1)** | 2026-12-29 |  |
+| **[Rethinking Evaluation Awareness in LLMs: What are we Measuring?](https://arxiv.org/abs/2612.47083v1)** | 2026-12-29 |  |
+| **[Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation](https://arxiv.org/abs/2612.47078v1)** | 2026-12-29 | <details><summary>50 pa...</summary><p>50 pages, 10 figures, 8 tables, 3 prompt templates</p></details> |
+| **[Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding](https://arxiv.org/abs/2612.47059v1)** | 2026-12-29 | <details><summary>15 pa...</summary><p>15 pages, 4 figures, 12 tables</p></details> |
+| **[DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker](https://arxiv.org/abs/2612.47046v1)** | 2026-12-29 | <details><summary>Accep...</summary><p>Accepted by EMNLP 2026 (Findings)</p></details> |
+| **[LoRA Fine-Tuning of Small Language Models for CWE-Aware Software Vulnerability Detection: A Comparative Study of Four Instruction-Tuned Models](https://arxiv.org/abs/2612.47034v1)** | 2026-12-29 | <details><summary>6 pag...</summary><p>6 pages, 3 tables. Accepted version. Presented at the 3rd International Conference on Cybersecurity, Privacy, and Digital Trust (BuildSEC 2026), University of Peradeniya, Sri Lanka, December 2026</p></details> |
+| **[Characterizing LLM-Based Family Education through the Lens of Activity Theory: A Scoping Review of the HCI Literature](https://arxiv.org/abs/2609.28886v2)** | 2026-12-29 |  |
+| **[TUIBench: A Reproducible Benchmark for Textual User Interface Issue Resolution](https://arxiv.org/abs/2612.46986v1)** | 2026-12-29 |  |
+| **[How Far Are We from Removing the Visual Encoder? Scaling Laws for Encoder-Free Multimodal Pretraining](https://arxiv.org/abs/2609.35457v2)** | 2026-12-29 |  |
+| **[Illusions of Confidence? Diagnosing LLM Truthfulness via Neighborhood Consistency](https://arxiv.org/abs/2601.05905v3)** | 2026-12-29 | ACL 2026 |
+| **[Self-Evolution Reasoner: Continuous Optimization via Policy-Intrinsic Exploration and Exploitation](https://arxiv.org/abs/2610.34137v2)** | 2026-12-29 |  |
+| **[WorkGenesis: Building the Worlds That Teach Agents to Work](https://arxiv.org/abs/2609.39325v2)** | 2026-12-29 | 47 pages |
 
 ## RAG
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[MH-RAG-DIVE: Dynamic and Cost-Efficient Multi-Hop RAG Evaluation via Tree-Cached Dialogue Simulation](https://arxiv.org/abs/2611.30335v2)** | 2026-12-29 | <details><summary>This ...</summary><p>This preprint was accepted for presentation at the 19th International Conference on Agents and Artificial Intelligence (ICAART27)</p></details> |
+| **[Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning](https://arxiv.org/abs/2612.05414v3)** | 2026-12-28 | <details><summary>14 pa...</summary><p>14 pages, 6 figures, 8 tables (+4p anc/supplement.pdf). v1.4.0: Qwen3-Embedding-8B (1024d) benchmarks on MuSiQue/2Wiki/HotpotQA (87.98% 0-LLM Light / 94.98% Heavy Macro R@5; 69.45 / 74.06 F1) & paired 1K MuSiQue 0-LLM vs. 10.3M-tok LLM-index ablation; artifact: https://github.com/WillCaptain/Ontology-RAG and https://doi.org/10.5281/zenodo.24768576</p></details> |
 | **[RIT-RAG: Navigating Document Corpora with Retrieval-Induced Trees](https://arxiv.org/abs/2610.11370v3)** | 2026-12-28 | <details><summary>25 pa...</summary><p>25 pages, 9 figures, 17 tables</p></details> |
 | **[Millisecond Retrieval, Second-Scale Answers: Measuring and Reducing Latency in Hybrid Document-Tabular RAG](https://arxiv.org/abs/2612.45247v1)** | 2026-12-28 |  |
 | **[Language as an Attack Surface: Defending Multilingual RAG Against Language-Allocation Poisoning](https://arxiv.org/abs/2612.44789v1)** | 2026-12-28 |  |
@@ -39,6 +41,4 @@ labels: documentation
 | **[Salience Induction in Multi-Hop RAG Agents: Truth-Preserving Binding Attacks and Defense](https://arxiv.org/abs/2607.17535v2)** | 2026-12-24 | <details><summary>Autho...</summary><p>Author accepted manuscript. Published in IEEE Transactions on Information Forensics and Security (TIFS), Early Access, 2026</p></details> |
 | **[DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation](https://arxiv.org/abs/2612.38955v1)** | 2026-12-23 | <details><summary>19 pa...</summary><p>19 pages, 2 figures. Supplementary PDF included as an ancillary file. Dataset: https://doi.org/10.5281/zenodo.25562830</p></details> |
 | **[Hit-RAG: Learning to Reason with Long Contexts via Preference Alignment](https://arxiv.org/abs/2603.07023v2)** | 2026-12-23 | <details><summary>21 pa...</summary><p>21 pages, 2 figures, 6 tables</p></details> |
-| **[Overview of the NTCIR-19 R2C2 (RAG Responses: Confident and Correct?) Task](https://arxiv.org/abs/2612.38304v1)** | 2026-12-23 |  |
-| **[HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering](https://arxiv.org/abs/2612.37492v1)** | 2026-12-22 |  |
 
